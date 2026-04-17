@@ -1,0 +1,7 @@
+<svg width="520" height="120" viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="120" rx="18" fill="#0B2A55"/>
+  <path d="M46 60L65 41H86L67 60L86 79H65L46 60Z" fill="#2395F3"/>
+  <path d="M68 60L87 41H108L89 60L108 79H87L68 60Z" fill="#4FC0FF"/>
+  <text x="128" y="63" fill="#F6F8FC" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="1.2">PROVIDENCE</text>
+  <text x="129" y="93" fill="#F6F8FC" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" letter-spacing="6">CAPITAL</text>
+</svg>

@@ -1,0 +1,533 @@
+:root {
+  --bg: #eef5ff;
+  --panel: #fbfdff;
+  --panel-strong: #f3f8ff;
+  --border: #bfd2ea;
+  --text: #12233c;
+  --muted: #667b99;
+  --accent: #0b2a55;
+  --accent-soft: #d7e9ff;
+  --danger: #b35a55;
+  --danger-soft: #f5dfdd;
+  --warning: #c68f2a;
+  --warning-soft: #f8edd6;
+  --success: #3a8f73;
+  --success-soft: #dcefe8;
+  --shadow: 0 18px 44px rgba(11, 42, 85, 0.09);
+  --radius: 22px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(79, 192, 255, 0.18), transparent 24%),
+    radial-gradient(circle at top right, rgba(35, 149, 243, 0.14), transparent 22%),
+    linear-gradient(180deg, #eef4fb 0%, #e8f0fb 100%);
+  color: var(--text);
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+p,
+li {
+  line-height: 1.6;
+}
+
+.appShell {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  padding: 32px 24px;
+  background:
+    linear-gradient(180deg, rgba(11, 42, 85, 0.98) 0%, rgba(7, 31, 66, 0.98) 100%);
+  color: #f6f8fc;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.brandLockup {
+  margin-bottom: 18px;
+}
+
+.brandLogo {
+  width: 100%;
+  height: auto;
+  max-width: 252px;
+}
+
+.brandKicker,
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.sidebar .brandKicker {
+  color: rgba(214, 232, 255, 0.82);
+}
+
+.brandTitle {
+  font-size: 2rem;
+  line-height: 1.08;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.brandCopy {
+  color: rgba(214, 232, 255, 0.78);
+}
+
+.nav {
+  display: grid;
+  gap: 10px;
+}
+
+.nav a {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(79, 192, 255, 0.1);
+  border: 1px solid rgba(79, 192, 255, 0.16);
+}
+
+.mainContent {
+  padding: 28px;
+}
+
+.stackLg {
+  display: grid;
+  gap: 24px;
+}
+
+.stackSm {
+  display: grid;
+  gap: 8px;
+}
+
+.panel,
+.heroPanel {
+  background: rgba(251, 253, 255, 0.95);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.panel {
+  padding: 24px;
+}
+
+.heroPanel {
+  padding: 28px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.heroText h1,
+.panel h2 {
+  margin: 0.3rem 0 0.6rem;
+}
+
+.heroText h1 {
+  font-size: clamp(2.1rem, 4vw, 3.5rem);
+  line-height: 0.95;
+}
+
+.lede {
+  max-width: 720px;
+  font-size: 1.05rem;
+}
+
+.heroStats {
+  display: grid;
+  gap: 12px;
+  min-width: 220px;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+}
+
+.compactHeroStats {
+  min-width: 320px;
+  align-self: stretch;
+}
+
+.metricTile {
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--panel-strong);
+  border: 1px solid var(--border);
+}
+
+.slimTile {
+  padding: 12px 14px;
+}
+
+.metricTile span,
+.smallLabel,
+.basis,
+.muted,
+.tableMeta {
+  color: var(--muted);
+}
+
+.metricTile strong {
+  display: block;
+  font-size: 1.6rem;
+  margin-top: 4px;
+}
+
+.sectionHeader,
+.rowBetween {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+select,
+.primaryButton,
+.secondaryButton {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #fbfdff;
+  padding: 10px 14px;
+  font: inherit;
+}
+
+.primaryButton {
+  background: var(--accent);
+  color: white;
+}
+
+.secondaryButton {
+  background: var(--panel-strong);
+}
+
+.priorityGrid,
+.precedentGrid,
+.quoteGrid,
+.bulletGrid,
+.ingestionGrid,
+.visualGrid {
+  display: grid;
+  gap: 16px;
+}
+
+.priorityGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.priorityCard,
+.precedentCard,
+.bulletCard,
+.quoteCard,
+.ingestionCard,
+.chartCard {
+  background: var(--panel-strong);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.visualGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.chartCard {
+  min-height: 320px;
+}
+
+.chartCard h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.chartTall {
+  min-height: 360px;
+}
+
+.chartWide {
+  grid-column: 1 / -1;
+}
+
+.priorityRank {
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+}
+
+.buttonRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.statusPill,
+.themeChip,
+.precedentScore {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+}
+
+.statusRed {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.statusYellow {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.statusGreen {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.themeChip,
+.precedentScore {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.statusLegendList,
+.sectorRoster {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.statusLegendItem,
+.sectorRosterItem {
+  padding-top: 10px;
+  border-top: 1px solid rgba(191, 210, 234, 0.7);
+}
+
+.miniList {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.overviewTopGrid {
+  align-items: start;
+}
+
+.pulseSummary,
+.portfolioPulseRow,
+.bucketGrid,
+.changeList,
+.causalGrid,
+.uploadPanel {
+  display: grid;
+  gap: 12px;
+}
+
+.pulseSummary,
+.portfolioPulseRow {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 14px;
+}
+
+.bucketGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.bucketCard,
+.changeItem {
+  background: var(--panel-strong);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.changeList {
+  margin-top: 6px;
+}
+
+.causalGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dataOpsPanel {
+  margin-top: 8px;
+}
+
+.uploadPanel {
+  grid-template-columns: 1.4fr 1fr;
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
+
+.uploadDropzone,
+.uploadNarrative,
+.livePreviewPanel {
+  background: var(--panel-strong);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.uploadDropzone {
+  display: grid;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.uploadInput {
+  display: none;
+}
+
+.errorText {
+  color: var(--danger);
+}
+
+.portfolioTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.portfolioTable th,
+.portfolioTable td {
+  text-align: left;
+  padding: 14px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.tableLink {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.twoColumn,
+.actionColumns {
+  display: grid;
+  gap: 20px;
+}
+
+.twoColumn {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.actionColumns {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.scoreGrid,
+.trendList {
+  display: grid;
+  gap: 10px;
+}
+
+.scoreRow,
+.trendRow {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.trendRow {
+  grid-template-columns: 1fr auto;
+}
+
+.trendGood strong {
+  color: var(--success);
+}
+
+.trendBad strong {
+  color: var(--danger);
+}
+
+.trendFlat strong {
+  color: var(--muted);
+}
+
+.chipRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+
+blockquote {
+  margin: 0;
+}
+
+.memoPanel {
+  display: grid;
+  gap: 24px;
+}
+
+.memoSection {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 20px;
+}
+
+@media (max-width: 1100px) {
+  .appShell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    gap: 20px;
+  }
+
+  .priorityGrid,
+  .twoColumn,
+  .actionColumns,
+  .visualGrid,
+  .heroStats,
+  .pulseSummary,
+  .portfolioPulseRow,
+  .bucketGrid,
+  .causalGrid,
+  .uploadPanel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  .mainContent {
+    padding: 16px;
+  }
+
+  .heroPanel,
+  .sectionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
